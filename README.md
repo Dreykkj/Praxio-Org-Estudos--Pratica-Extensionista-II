@@ -1,5 +1,4 @@
 # Pratica-Extensionista-II
-Nosso projeto Práxio
 
 Grupo: Andrey Dantas, Eduardo Washington, Logan Gabriel e Ray Kelvin
 
