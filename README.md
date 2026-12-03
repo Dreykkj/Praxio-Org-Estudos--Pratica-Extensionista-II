@@ -1,7 +1,6 @@
 # Pratica-Extensionista-II
 Nosso projeto Práxio
 
-RELATÓRIO DE DESENVOLVIMENTO
 Grupo: Andrey Dantas, Eduardo Washington, Logan Gabriel e Ray Kelvin
 
 Este projeto foi criado com o objetivo de ajudar estudantes a gerenciar seus afazeres, encontros e obrigações de estudo.
