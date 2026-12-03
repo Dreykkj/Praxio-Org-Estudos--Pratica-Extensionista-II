@@ -8,10 +8,6 @@ A proposta central é fornecer um instrumento descomplicado e útil, onde o estu
 
 
 
-A construção do Praxio usou HTML, CSS e JavaScript. A primeira seção é a página de entrada, onde aparecem as recordações registradas, seus prazos, horários e tipos. Há também um card que exibe a quantidade de afazeres em espera, distinguindo testes e trabalhos. A segunda seção é o calendário, que mostra um calendário completo. Nela, o usuário pode se mover entre os meses, escolher um dia em particular e ver os compromissos registrados para esse período.
-
-
-
 Ferramentas usadas:
 HTML, CSS, JAVASCRIPT E LOCALSTORAGE
 
